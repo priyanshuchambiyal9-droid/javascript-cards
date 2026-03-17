@@ -1,0 +1,188 @@
+body {
+    background: whitesmoke;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.flipkart-logo {
+    display: flex;
+    background: rgba(255, 255, 0, 0.864);
+    align-items: center;
+    width: 100%;
+    padding: 18px 30px;
+    border-radius: 6px;
+
+}
+
+.flipkart-logo img {
+    width: 40px;
+    margin-right: 10px;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: whitesmoke;
+
+}
+
+.card {
+    width: 250px;
+    background: white;
+    padding: 15px;
+    border-radius: 6px;
+}
+
+.card img {
+    width: 100%;
+}
+
+.rating {
+    margin: 10px 0;
+}
+
+.rating span:first-child {
+    background: green;
+    color: white;
+    padding: 3px 6px;
+    border-radius: 4px;
+}
+
+.price {
+    margin: 8px 0;
+
+}
+
+#price {
+    font-size: 20px;
+    font-weight: bold;
+
+}
+
+#oldprice {
+    text-decoration: line-through;
+    color: gray;
+    margin-left: 6px;
+}
+
+#discount {
+    color: green;
+    margin-left: 6px;
+}
+
+.bank {
+    color: green;
+    font-weight: 600;
+
+}
+
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: whitesmoke;
+
+}
+
+.card1 {
+    width: 250px;
+    background: white;
+    padding: 15px;
+    border-radius: 6px;
+
+}
+
+.card1 img {
+    width: 100%;
+
+
+
+}
+.rating1{
+    margin: 10px 0;
+}
+
+.rating1 span:first-child {
+    background: green;
+    color: white;
+    padding: 3px 6px;
+    border-radius: 4px;
+    
+}
+
+.price1 {
+    margin: 8px 0;
+    
+
+}
+
+#price1 {
+    font-size: 20px;
+    font-weight: bold;
+}
+
+#oldprice1 {
+    text-decoration: line-through;
+    color: gray;
+    margin-left: 6px;
+}
+
+.bank1 {
+    color: green;
+    font-weight: 600;
+
+}
+
+
+.card2 {
+    width: 250px;
+    background: white;
+    padding: 15px;
+    border-radius: 6px;
+
+}
+
+.card2 img {
+    width: 100%;
+
+
+
+}
+
+.rating2 {
+    margin: 10px 0;
+    font-weight: 400;
+}
+
+.rating2 span:first-child {
+    background: green;
+    color: white;
+    padding: 3px 6px;
+    border-radius: 4px;
+    font-weight: 400;
+}
+
+.price2 {
+    margin: 8px 0;
+   
+
+}
+
+#price2 {
+    font-size: 20px;
+    font-weight: bold;
+}
+
+#oldprice2 {
+    text-decoration: line-through;
+    color: gray;
+    margin-left: 6px;
+}
+
+.bank2 {
+    color: green;
+    font-weight: 600;
+
+}
+
+.main {
+    display: flex;
+    justify-content: space-evenly;
+}
